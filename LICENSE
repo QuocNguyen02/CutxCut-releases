@@ -1,21 +1,141 @@
-MIT License
+CutxCut
+Copyright (c) 2026 Nguyễn Tiến Quốc. Bảo lưu mọi quyền. All rights reserved.
 
-Copyright (c) 2026 Elliott Tate
+Tiếng Việt ở trên, English below. Nếu hai bản khác nhau, bản tiếng Việt được áp dụng.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+======================================================================
+THỎA THUẬN CẤP PHÉP SỬ DỤNG PHẦN MỀM CUTXCUT
+======================================================================
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Bằng việc cài đặt hoặc sử dụng CutxCut (gồm ứng dụng CutxCut.app, các thành phần nạp vào
+Final Cut Pro, plug-in, công cụ đi kèm, tài liệu và các bản cập nhật, gọi chung là "Phần mềm"),
+bạn đồng ý với các điều khoản dưới đây. Nếu không đồng ý, đừng cài đặt hay sử dụng Phần mềm.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. Quyền sở hữu
+   Phần mềm, mã nguồn và mã máy của Phần mềm thuộc bản quyền của Nguyễn Tiến Quốc, trừ các
+   thành phần bên thứ ba nêu ở Điều 2. Phần mềm được cấp phép sử dụng, không phải được bán.
+   Mã nguồn của CutxCut không được công bố.
+
+2. Thành phần của bên thứ ba
+   Phần mềm có chứa các thành phần mã nguồn mở và của bên thứ ba, trong đó có SpliceKit của
+   tác giả Brian Elliott Tate (giấy phép MIT). Mỗi thành phần đó do giấy phép riêng của nó điều
+   chỉnh, được liệt kê đầy đủ trong tệp THIRD_PARTY_NOTICES.txt đi kèm. Không điều khoản nào
+   trong Thỏa thuận này hạn chế quyền mà các giấy phép đó trao cho bạn đối với chính các
+   thành phần đó.
+
+3. Quyền được cấp
+   Với một mã kích hoạt (license key) hợp lệ, bạn được cấp quyền không độc quyền, không
+   chuyển nhượng, để cài đặt và sử dụng Phần mềm trên máy Mac mà mã kích hoạt được cấp cho,
+   với các tính năng mà mã đó mở, phục vụ công việc của bạn, kể cả công việc thương mại.
+
+4. Những điều không được làm
+   Trừ khi pháp luật cho phép rõ ràng, hoặc giấy phép của một thành phần bên thứ ba cho phép
+   đối với chính thành phần đó, bạn không được:
+   a) sao chép, phân phối, bán, cho thuê, cho mượn, đăng tải hoặc chia sẻ Phần mềm, bộ cài
+      (DMG) hay mã kích hoạt cho người khác;
+   b) dịch ngược, giải mã, tháo rời, sửa đổi hoặc tạo sản phẩm phái sinh từ Phần mềm;
+   c) vô hiệu hóa, vượt qua hoặc làm sai lệch cơ chế kích hoạt, mã máy hay chữ ký của
+      Phần mềm, hoặc tạo, phát tán công cụ làm việc đó;
+   d) xóa hoặc thay đổi các thông báo bản quyền trong Phần mềm.
+
+5. Final Cut Pro và dịch vụ bên ngoài
+   CutxCut là phần mềm độc lập, không liên kết với và không được Apple Inc. bảo trợ. Final Cut
+   Pro là nhãn hiệu của Apple Inc. Bạn cần có bản quyền Final Cut Pro hợp lệ. Các tính năng dùng
+   dịch vụ bên ngoài (Google Gemini, OpenAI, fal.ai, ElevenLabs và các dịch vụ khác) dùng khóa
+   API của chính bạn và chịu điều khoản, chi phí của nhà cung cấp đó.
+
+6. Cập nhật và báo cáo lỗi
+   Phần mềm có thể kiểm tra và tải bản cập nhật qua Internet; có thể tắt việc tự kiểm tra
+   (Toolkit ▸ Options ▸ Tự kiểm tra cập nhật mỗi ngày, và trong CutxCut.app).
+   Khi "Gửi báo cáo lỗi" đang bật (mặc định bật; tắt ở Toolkit ▸ Options ▸ Gửi báo cáo lỗi, và
+   "Send Crash Reports" trong CutxCut.app), Phần mềm gửi báo cáo khi Final Cut Pro hoặc CutxCut
+   gặp lỗi, gồm vị trí lỗi trong mã chương trình, phiên bản CutxCut, Final Cut Pro và macOS,
+   kiểu máy Mac và các dòng ghi chú cố định của CutxCut, để phục vụ việc sửa lỗi. Phần mềm
+   được thiết kế để lọc khỏi báo cáo tên thư viện, sự kiện, dự án, đường dẫn tệp, địa chỉ
+   web, khoá API, khoá bản quyền và mã máy, và không gửi nội dung media hay tên của bạn.
+
+7. Không bảo hành
+   Phần mềm được cung cấp "nguyên trạng", không có bảo hành dưới bất kỳ hình thức nào, rõ ràng
+   hay ngụ ý. Hãy sao lưu thư viện và dữ liệu của bạn trước khi sử dụng.
+
+8. Giới hạn trách nhiệm
+   Trong phạm vi tối đa pháp luật cho phép, tác giả không chịu trách nhiệm cho bất kỳ thiệt hại
+   nào, trực tiếp hay gián tiếp, kể cả mất dữ liệu, mất doanh thu hay gián đoạn công việc,
+   phát sinh từ việc sử dụng hoặc không thể sử dụng Phần mềm. Tổng trách nhiệm (nếu có) không
+   vượt quá số tiền bạn đã trả cho mã kích hoạt.
+
+9. Chấm dứt
+   Quyền sử dụng tự động chấm dứt nếu bạn vi phạm Thỏa thuận này. Khi đó bạn phải ngừng sử
+   dụng và xóa Phần mềm. Mã kích hoạt bị chia sẻ hoặc dùng trái phép có thể bị thu hồi.
+
+10. Luật áp dụng
+   Thỏa thuận này được điều chỉnh bởi pháp luật Việt Nam.
+
+======================================================================
+CUTXCUT SOFTWARE LICENSE AGREEMENT
+======================================================================
+
+By installing or using CutxCut (the CutxCut.app application, the components loaded into
+Final Cut Pro, plug-ins, bundled tools, documentation and updates, together the "Software"),
+you agree to the terms below. If you do not agree, do not install or use the Software.
+
+1. Ownership
+   The Software, its source code and object code are copyrighted by Nguyễn Tiến Quốc, except
+   the third-party components in section 2. The Software is licensed, not sold. The source
+   code of CutxCut is not published.
+
+2. Third-party components
+   The Software contains open-source and third-party components, including SpliceKit by
+   Brian Elliott Tate (MIT License). Each of them is governed by its own license, listed in
+   full in the accompanying THIRD_PARTY_NOTICES.txt. Nothing in this Agreement limits the
+   rights those licenses grant you in those components themselves.
+
+3. License grant
+   With a valid license key you are granted a non-exclusive, non-transferable license to
+   install and use the Software on the Mac the key was issued for, with the features the key
+   unlocks, for your own work, including commercial work.
+
+4. Restrictions
+   Except where the law expressly allows it, or a third-party component's license allows it
+   for that component, you may not:
+   a) copy, distribute, sell, rent, lend, upload or share the Software, its installer (DMG)
+      or license keys with others;
+   b) reverse engineer, decompile, disassemble, modify or create derivative works of the
+      Software;
+   c) disable, bypass or tamper with the Software's activation, machine ID or signatures, or
+      make or distribute tools that do so;
+   d) remove or alter copyright notices in the Software.
+
+5. Final Cut Pro and outside services
+   CutxCut is independent software, not affiliated with or endorsed by Apple Inc. Final Cut
+   Pro is a trademark of Apple Inc. You need a valid Final Cut Pro license. Features that use
+   outside services (Google Gemini, OpenAI, fal.ai, ElevenLabs and others) use your own API
+   keys and are subject to that provider's terms and charges.
+
+6. Updates and crash reports
+   The Software may check for and download updates over the Internet; automatic checks can be
+   turned off (Toolkit ▸ Options ▸ Tự kiểm tra cập nhật mỗi ngày, and in CutxCut.app).
+   While "Send crash reports" is on (on by default; turn it off in Toolkit ▸ Options ▸ Gửi báo
+   cáo lỗi, and "Send Crash Reports" in CutxCut.app), the Software sends a report when Final
+   Cut Pro or CutxCut hits an error, containing where the error occurred in the program code,
+   the CutxCut, Final Cut Pro and macOS versions, the Mac model and CutxCut's fixed log
+   messages, to help fix bugs. The Software is designed to filter library, event and project
+   names, file paths, web addresses, API keys, license keys and machine IDs out of reports, and
+   does not send media content or your name.
+
+7. No warranty
+   The Software is provided "as is", without warranty of any kind, express or implied. Back up
+   your libraries and data before use.
+
+8. Limitation of liability
+   To the maximum extent permitted by law, the author is not liable for any damages, direct or
+   indirect, including loss of data, revenue or business interruption, arising from the use of
+   or inability to use the Software. Total liability, if any, is limited to the amount you paid
+   for the license key.
+
+9. Termination
+   This license ends automatically if you breach this Agreement. You must then stop using and
+   delete the Software. License keys that are shared or misused may be revoked.
+
+10. Governing law
+   This Agreement is governed by the laws of Vietnam.
