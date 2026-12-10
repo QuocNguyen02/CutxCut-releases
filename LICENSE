@@ -18,7 +18,8 @@ bạn đồng ý với các điều khoản dưới đây. Nếu không đồng 
 
 2. Thành phần của bên thứ ba
    Phần mềm có chứa các thành phần mã nguồn mở và của bên thứ ba, trong đó có SpliceKit của
-   tác giả Brian Elliott Tate (giấy phép MIT). Mỗi thành phần đó do giấy phép riêng của nó điều
+   tác giả Brian Elliott Tate (giấy phép MIT) và TNDP x FCPVN x Multiplysound của ntvmedia35
+   (giấy phép MIT). Mỗi thành phần đó do giấy phép riêng của nó điều
    chỉnh, được liệt kê đầy đủ trong tệp THIRD_PARTY_NOTICES.txt đi kèm. Không điều khoản nào
    trong Thỏa thuận này hạn chế quyền mà các giấy phép đó trao cho bạn đối với chính các
    thành phần đó.
@@ -86,7 +87,8 @@ you agree to the terms below. If you do not agree, do not install or use the Sof
 
 2. Third-party components
    The Software contains open-source and third-party components, including SpliceKit by
-   Brian Elliott Tate (MIT License). Each of them is governed by its own license, listed in
+   Brian Elliott Tate (MIT License) and TNDP x FCPVN x Multiplysound by ntvmedia35 (MIT
+   License). Each of them is governed by its own license, listed in
    full in the accompanying THIRD_PARTY_NOTICES.txt. Nothing in this Agreement limits the
    rights those licenses grant you in those components themselves.
 
